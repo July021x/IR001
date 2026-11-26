@@ -1,0 +1,146 @@
+/* Smooth scrolling when clicking navigation tabs */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef7fc; /* Soft light-blue page background */
+  color: #1e3a5f;            /* Deep navy text for readability */
+  line-height: 1.6;
+}
+
+/* Header & Navigation Bar */
+header {
+  background: linear-gradient(135deg, #bfe4f9, #8ecae6);
+  padding: 2.5rem 1rem 1.5rem;
+  text-align: center;
+  border-bottom: 3px solid #5fa8d3;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  transition: transform 0.3s ease-in-out;
+}
+
+/* Slides the header completely out of view when scrolling down */
+header.nav-hidden {
+  transform: translateY(-100%);
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #0d2b45;
+}
+
+.tagline {
+  font-size: 1rem;
+  color: #1d4e75;
+  margin-bottom: 1.25rem;
+}
+
+/* Navigation Tabs */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.tabs a {
+  text-decoration: none;
+  background-color: #ffffff;
+  color: #1b4965;
+  padding: 0.5rem 0.95rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: 1px solid #8ecae6;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+
+.tabs a:hover {
+  background-color: #219ebc;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Main Content Layout */
+main {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border-left: 5px solid #5fa8d3;
+  border-radius: 10px;
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 10px rgba(33, 158, 188, 0.1);
+  scroll-margin-top: 25px;
+}
+
+.card h2 {
+  color: #1b4965;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid #d8effa;
+  padding-bottom: 0.4rem;
+}
+
+.card h3 {
+  color: #219ebc;
+  margin-bottom: 0.4rem;
+}
+
+.card ul {
+  padding-left: 1.25rem;
+}
+
+.card li {
+  margin-bottom: 0.4rem;
+}
+
+/* Educational Background Spacing */
+.edu-item {
+  margin-bottom: 1.25rem;
+}
+
+.edu-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Two-Column Grid for Strengths & Weaknesses */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+/* Placeholder Styling for Best Works */
+.placeholder-card {
+  border-left: 5px dashed #8ecae6;
+  background-color: #f7fcff;
+  text-align: center;
+}
+
+.placeholder-text {
+  color: #5c7c99;
+  font-style: italic;
+  padding: 1rem 0;
+}
+
+/* Responsive Adjustment for Small Screens */
+@media (max-width: 600px) {
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+}

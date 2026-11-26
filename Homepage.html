@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="Homepage.css">
+</head>
+<body>
+
+  <!-- Header & Navigation Tabs -->
+  <header id="navbar">
+    <div class="header-content">
+      <h1>Justine M. Estavillo</h1>
+      <p class="tagline">Aspiring Game Developer, BSEMC, or One life, one game— make every move COUNT and own your NAME</p>
+    </div>
+    <nav class="tabs">
+      <a href="#about">About Me</a>
+      <a href="#education">Educational Background</a>
+      <a href="#strengths">Strengths & Weaknesses</a>
+      <a href="#values">Values & Principles</a>
+      <a href="#vision">Vision & Mission</a>
+      <a href="#achievements">Achievements & Milestones</a>
+      <a href="#works">Best Works</a>
+    </nav>
+  </header>
+
+  <!-- Main Content Sections -->
+  <main>
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>Hi! I am an aspiring game developer who wants to bring my ideas to life. I love simplicity, so I enjoy making things that are clean, clear, and easy to enjoy. Outside of coding, I love doing random things like playing games, listening to music, singing, and hanging out with friends. Lastly, I value honesty and kindness in everything I do.</p>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Educational Background</h2>
+
+      <div class="edu-item">
+        <h3>CIIT College of Arts and Technology (2026–Present)</h3>
+        <p>Currently the best school I have been in, where I am continuing my journey in technology and game development.</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Senior High School - Dee Hwa Liong Academy (2024–2026)</h3>
+        <p>This is where I started to learn more about my interests, especially programming. It also taught me how to take care of my overall physical and mental health.</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Junior High School - Santolan High School (2020–2024)</h3>
+        <p>It improved everything that Santolan Elementary School taught me and helped me figure out what I am truly interested in.</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Elementary - Santolan Elementary School (2014–2020)</h3>
+        <p>It taught me how to do projects, work independently on my own, find what my interests are, and much more.</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Kindergarten - Santolan Elementary School</h3>
+        <p>Located in Santolan Elementary School, this stage taught me how to socialize and get along with other people.</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Pre-School</h3>
+        <p>This is where it all started. It taught me the basics of learning and how to listen to teachers.</p>
+      </div>
+    </section>
+
+    <section id="strengths" class="card">
+      <h2>Strengths & Weaknesses</h2>
+      <div class="two-columns">
+        <div>
+          <h3>Strengths</h3>
+          <ul>
+            <li>Independent Learner</li>
+            <li>Appreciation for Simplicity</li>
+            <li>Honest and Kind</li>
+            <li>Creative and Curious</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Weaknesses</h3>
+          <ul>
+            <li>Overthinking</li>
+            <li>Procrastination</li>
+            <li>Public Speaking</li>
+            <li>Distracted Easily</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="values" class="card">
+      <h2>Values & Principles</h2>
+      <ul>
+        <li><strong>Honesty:</strong> Being truthful in my words, actions, and work.</li>
+        <li><strong>Kindness:</strong> Treating everyone with patience, empathy, and respect.</li>
+        <li><strong>Simplicity:</strong> Keeping my ideas, designs, and life clear and not complicated.</li>
+        <li><strong>Balance and Health:</strong> Taking care of my physical and mental well-being while working toward my goals.</li>
+        <li><strong>Continuous Growth:</strong> Learning something new every day and improving step by step.</li>
+      </ul>
+    </section>
+
+    <section id="vision" class="card">
+      <h2>Vision & Mission</h2>
+      <p><strong>Vision:</strong> To become a game developer who brings ideas to life and tells meaningful stories. I want to create games that show players the real consequences of their actions, even if a bad ending makes them dislike the game, so they can reflect on what they have done.</p>
+      <p><strong>Mission:</strong> To keep learning and improving my programming and storytelling skills step by step, stay honest and kind in everything I do, and keep my work simple while turning my concepts into reality.</p>
+    </section>
+
+    <section id="achievements" class="card">
+  <h2>Achievements & Milestones</h2>
+  <ul>
+    <li>Graduated With Honors and received a medal at Dee Hwa Liong Academy (2026)</li>
+    <li>Enrolled at CIIT College of Arts and Technology to pursue game development (2026)</li>
+    <li>Discovered programming and began building projects from scratch</li>
+    <li>Created my first personal homepage using HTML and CSS</li>
+  </ul>
+</section>
+
+    <section id="works" class="card placeholder-card">
+      <h2>Best Works</h2>
+      <p class="placeholder-text">NOT AVAILABLE</p>
+    </section>
+  </main>
+
+  <script>
+    let lastScrollY = window.scrollY;
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > lastScrollY && window.scrollY > 100) {
+        // Scrolling down: hide header
+        navbar.classList.add("nav-hidden");
+      } else {
+        // Scrolling up: show header
+        navbar.classList.remove("nav-hidden");
+      }
+      lastScrollY = window.scrollY;
+    });
+  </script>
+
+</body>
+</html>
